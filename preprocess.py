@@ -9,7 +9,7 @@ import cv2
 import numpy as np
 
 BASE = Path(__file__).resolve().parent
-DEFAULT_INPUT = BASE / "images" / "original.jpg"
+DEFAULT_INPUT = BASE / "original.jpg"
 RESULTS = BASE / "results"
 
 
