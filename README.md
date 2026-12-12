@@ -57,7 +57,11 @@ python -m streamlit run main.py
 4. 이미지에서 추출된 텍스트를 확인합니다.
 5. 'TXT 파일 다운로드' 버튼을 눌러 결과를 저장합니다.
 
-## 6. 이미지 전처리 및 OCR 비교 실험
+## 6. 프로그램 실행 화면
+
+![한국어 OCR 프로그램 실행 화면](KakaoTalk_20261212_223945615.png)
+
+## 7. 이미지 전처리 및 OCR 비교 실험
 
 이미지 전처리 방법에 따른 OCR 인식 성능을 비교하기 위해 Tesseract를 이용한 실험을 진행했습니다.
 
@@ -97,7 +101,7 @@ CER(Character Error Rate)은 문자 인식 오류율을 나타내며, 값이 낮
 
 ※ 위 실험은 Tesseract를 이용한 별도의 전처리 성능 비교이며, 실제 프로그램의 문자 인식에는 EasyOCR을 사용합니다.
 
-## 7. 참고 자료
+## 8. 참고 자료
 
 - [EasyOCR 공식 GitHub](https://github.com/JaidedAI/EasyOCR)
 - [OpenCV 공식 문서](https://docs.opencv.org/)
