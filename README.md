@@ -59,7 +59,7 @@ python -m streamlit run main.py
 
 ## 6. 프로그램 실행 화면
 
-![한국어 OCR 프로그램 실행 화면](KakaoTalk_20261212_223945615.png)
+
 
 <img width="826" height="1164" alt="image" src="https://github.com/user-attachments/assets/c61d15f5-07b1-49de-aae5-c463d5d7e5fc" />
 
