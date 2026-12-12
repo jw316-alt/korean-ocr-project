@@ -59,8 +59,6 @@ python -m streamlit run main.py
 
 ## 6. 프로그램 실행 화면
 
-
-
 <img width="826" height="1164" alt="image" src="https://github.com/user-attachments/assets/c61d15f5-07b1-49de-aae5-c463d5d7e5fc" />
 
 
